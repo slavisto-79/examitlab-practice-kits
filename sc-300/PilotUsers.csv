@@ -1,0 +1,21 @@
+EmployeeID,Name,Department,Role,CA Pilot,Emergency Access,MFA registered
+E01,Mina Patel,Sales,Analyst,Yes,No,Yes
+E02,Theo Weber,Operations,Coordinator,No,No,No
+E03,Lea Dubois,Finance,Accountant,Yes,No,No
+E04,Ari Carter,IT,Administrator,Yes,Yes,Yes
+E05,Emil Berg,Sales,Manager,No,No,Yes
+E06,Pia Silva,HR,Recruiter,Yes,No,Yes
+E07,Omar Hassan,IT,Support,No,No,Yes
+E08,Nina Flores,Finance,Analyst,Yes,No,Yes
+E09,Daan Smit,Operations,Manager,Yes,No,No
+E10,Elena Popova,Legal,Analyst,No,No,Yes
+E11,Ken Mori,IT,Administrator,No,Yes,Yes
+E12,Zoe Stone,HR,Manager,No,No,No
+E13,Lukas Schmidt,Finance,Controller,Yes,No,Yes
+E14,Iris Chen,Sales,Analyst,No,No,No
+E15,Tariq Ali,IT,Support,Yes,No,Yes
+E16,Ana Ruiz,Operations,Coordinator,No,No,Yes
+E17,Noah Park,Legal,Analyst,Yes,No,No
+E18,Faye Jones,Finance,Accountant,No,No,Yes
+E19,Vera Novak,IT,Administrator,Yes,Yes,Yes
+E20,Bruno Costa,Sales,Manager,Yes,No,Yes
